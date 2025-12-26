@@ -1,0 +1,14 @@
+# Database drivers for Python
+# SQLite is built into Python, no additional package needed
+
+# PostgreSQL driver
+psycopg2-binary==2.9.9
+
+# MySQL driver
+mysql-connector-python==8.2.0
+
+# Alternative MySQL driver (more performant)
+PyMySQL==1.1.0
+
+# SQLAlchemy - ORM and database abstraction layer
+SQLAlchemy==2.0.23
